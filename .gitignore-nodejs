@@ -1,0 +1,69 @@
+# ========== NODE.JS ==========
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
+.npm
+
+# ========== ENVIRONNEMENT ==========
+.env
+.env.local
+.env.*.local
+
+# ========== IDE & EDITEURS ==========
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ========== OS ==========
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# ========== BUILD & DIST ==========
+dist/
+build/
+.next/
+.nuxt/
+
+# ========== LOGS ==========
+logs/
+*.log
+npm-debug.log*
+lerna-debug.log*
+
+# ========== COVERAGE ==========
+coverage/
+.nyc_output/
+
+# ========== DEPLOYMENT ==========
+.vercel
+.now
+out/
+
+# ========== CUSTOM ==========
+# Ajouter vos dossiers/fichiers à ignorer ici
+temp/
+tmp/
+uploads/
+
+# ========== PM2 ==========
+pm2.config.js
+ecosystem.config.js
+
+# ========== NGINX ==========
+*.conf.backup
+
+# ========== CERTIFICATS SSL ==========
+*.pem
+*.key
+*.crt
+
+# ========== PROCESS ==========
+.pid
